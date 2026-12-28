@@ -1,5 +1,5 @@
 # Week 1 Assessment: HR Analysis
-Status: draft
+Status: ready for review
 
 ## Setup
 bash
