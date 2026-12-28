@@ -1,14 +1,13 @@
 # Week 1 Assessment: HR Analysis
-Status: in progress
+Status: ready for review
 
 ## Setup
-bash
-python -m venv .venv
-source .venv/Scripts/activate
-pip install -r requirements.txt
-cp .env.example .env
-python src/task1.py
-python src/task2.py
+    python -m venv .venv
+    source .venv/Scripts/activate
+    pip install -r requirements.txt
+    cp .env.example .env
+    python src/task1.py
+    python src/task2.py
 
 Then open notebooks/analysis.ipynb and click Run All.
 
